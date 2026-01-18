@@ -1,0 +1,5 @@
+services:
+  ping:
+    image: ghcr.io/scape-labs/ping:v1.0.0
+  pong:
+    image: ghcr.io/scape-labs/pong:v1.0.0
